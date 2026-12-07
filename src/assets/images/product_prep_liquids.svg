@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4EE"/>
+  <ellipse cx="300" cy="492" rx="205" ry="20" fill="#171412" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="goldLid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5C16C"/>
+      <stop offset="100%" stop-color="#9A6B16"/>
+    </linearGradient>
+    <linearGradient id="darkBottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#0D0D0F"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottle 1: Dehydrator (Frost Glass) -->
+  <rect x="114" y="168" width="38" height="92" rx="8" fill="#171412"/>
+  <rect x="86" y="256" width="94" height="218" rx="18" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="3"/>
+  <rect x="100" y="302" width="66" height="122" rx="10" fill="#F4F0E8"/>
+  <rect x="112" y="330" width="42" height="6" rx="3" fill="#171412"/>
+  <rect x="118" y="346" width="30" height="4" rx="2" fill="#9A6B16"/>
+  <!-- Bottle 2: Primer (Matte Dark with Gold Cap) -->
+  <rect x="228" y="138" width="44" height="106" rx="10" fill="url(#goldLid)"/>
+  <rect x="196" y="240" width="108" height="234" rx="20" fill="url(#darkBottle)"/>
+  <rect x="212" y="294" width="76" height="130" rx="12" fill="#1F1D1B" stroke="#C99A3E" stroke-width="1.5"/>
+  <rect x="224" y="328" width="52" height="7" rx="3.5" fill="#E5C16C"/>
+  <rect x="232" y="346" width="36" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7"/>
+  <!-- Bottle 3: Rubber Base (Soft Rose Bottle) -->
+  <rect x="348" y="152" width="42" height="98" rx="9" fill="#171412"/>
+  <rect x="318" y="246" width="102" height="228" rx="20" fill="#F2D7DC" stroke="#DEC0C6" stroke-width="2"/>
+  <rect x="334" y="298" width="70" height="124" rx="10" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="346" y="328" width="46" height="6" rx="3" fill="#171412"/>
+  <rect x="352" y="344" width="34" height="5" rx="2.5" fill="#9A6B16"/>
+  <!-- Bottle 4: No-Wipe Top Coat (Champagne Glass) -->
+  <rect x="458" y="168" width="38" height="92" rx="8" fill="url(#goldLid)"/>
+  <rect x="430" y="256" width="94" height="218" rx="18" fill="#EFE8DA" stroke="#D5C8AE" stroke-width="2"/>
+  <rect x="444" y="302" width="66" height="122" rx="10" fill="#FFFFFF"/>
+  <rect x="456" y="330" width="42" height="6" rx="3" fill="#9A6B16"/>
+  <rect x="462" y="346" width="30" height="4" rx="2" fill="#6B645C"/>
+</svg>

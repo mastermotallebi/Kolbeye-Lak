@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4EE"/>
+  <ellipse cx="300" cy="492" rx="185" ry="20" fill="#171412" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="amberGlass" x1="150" y1="180" x2="270" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="jarCap" x1="290" y1="240" x2="470" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="goldCap" x1="170" y1="115" x2="250" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C16C"/>
+      <stop offset="100%" stop-color="#9A6B16"/>
+    </linearGradient>
+  </defs>
+  <!-- Liquid Monomer Bottle (Left) -->
+  <rect x="178" y="118" width="64" height="58" rx="10" fill="url(#goldCap)"/>
+  <rect x="190" y="172" width="40" height="28" fill="#D6D3D1"/>
+  <path d="M132 228C132 206 150 192 174 192H246C270 192 288 206 288 228V446C288 466 272 480 252 480H168C148 480 132 466 132 446V228Z" fill="url(#amberGlass)"/>
+  <!-- Bottle Highlight & Label -->
+  <rect x="150" y="264" width="120" height="148" rx="12" fill="#FAF8F5" fill-opacity="0.94"/>
+  <rect x="166" y="294" width="88" height="8" rx="4" fill="#171412"/>
+  <rect x="176" y="314" width="68" height="6" rx="3" fill="#9A6B16"/>
+  <rect x="166" y="376" width="88" height="4" rx="2" fill="#D6CFC2"/>
+  <!-- Acrylic Powder Jar (Right) -->
+  <rect x="292" y="298" width="184" height="176" rx="24" fill="#FFFFFF" stroke="#DDD5C7" stroke-width="3"/>
+  <rect x="298" y="254" width="172" height="48" rx="14" fill="url(#jarCap)"/>
+  <rect x="298" y="290" width="172" height="7" fill="#C99A3E"/>
+  <!-- Pink Cover Powder Window -->
+  <rect x="314" y="328" width="140" height="96" rx="16" fill="#F6D8DC"/>
+  <path d="M314 368C346 350 416 378 454 358V408C454 417 447 424 438 424H330C321 424 314 417 314 408V368Z" fill="#EEBEC5"/>
+  <!-- Small label bar -->
+  <rect x="334" y="440" width="100" height="8" rx="4" fill="#6B645C" fill-opacity="0.45"/>
+</svg>

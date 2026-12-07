@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F7F4EE"/>
+  <ellipse cx="300" cy="492" rx="205" ry="24" fill="#171412" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="collectorBody" x1="90" y1="180" x2="510" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAE4D9"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="120" y1="160" x2="480" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C16C"/>
+      <stop offset="50%" stop-color="#B8862D"/>
+      <stop offset="100%" stop-color="#8C6218"/>
+    </linearGradient>
+    <linearGradient id="ventMesh" x1="200" y1="220" x2="400" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#292524"/>
+      <stop offset="100%" stop-color="#0D0D0F"/>
+    </linearGradient>
+  </defs>
+  <!-- Main ergonomic sloped housing -->
+  <path d="M96 310C96 226 164 176 300 176C436 176 504 226 504 310L486 436C482 462 460 476 432 476H168C140 476 118 462 114 436L96 310Z" fill="url(#collectorBody)" stroke="#DDD5C7" stroke-width="3"/>
+  <!-- Champagne gold contour ring -->
+  <ellipse cx="300" cy="292" rx="146" ry="86" fill="url(#goldRim)"/>
+  <!-- Suction intake grille -->
+  <ellipse cx="300" cy="292" rx="132" ry="74" fill="url(#ventMesh)"/>
+  <!-- Concentric turbine rings -->
+  <ellipse cx="300" cy="292" rx="108" ry="58" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="2"/>
+  <ellipse cx="300" cy="292" rx="80" ry="42" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="2"/>
+  <ellipse cx="300" cy="292" rx="52" ry="26" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="2"/>
+  <!-- Fan blades subtle hint -->
+  <path d="M300 245C316 266 322 280 300 292C278 280 284 266 300 245Z" fill="#44403C"/>
+  <path d="M300 339C284 318 278 304 300 292C322 304 316 318 300 339Z" fill="#44403C"/>
+  <path d="M230 292C258 278 276 278 300 292C276 306 258 306 230 292Z" fill="#57534E"/>
+  <path d="M370 292C342 306 324 306 300 292C324 278 342 278 370 292Z" fill="#57534E"/>
+  <circle cx="300" cy="292" r="14" fill="url(#goldRim)"/>
+  <!-- Rotary power dial on front -->
+  <rect x="242" y="408" width="116" height="36" rx="18" fill="#171412"/>
+  <circle cx="272" cy="426" r="10" fill="url(#goldRim)"/>
+  <rect x="296" y="421" width="40" height="10" rx="5" fill="#E5C16C" fill-opacity="0.85"/>
+</svg>

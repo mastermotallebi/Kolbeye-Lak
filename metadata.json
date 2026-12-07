@@ -1,0 +1,8 @@
+{
+  "name": "فروشگاه کلبه لاک",
+  "description": "پیش‌نمایش فروشگاه اینترنتی فروشگاه کلبه لاک—فروش تخصصی انواع تجهیزات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
